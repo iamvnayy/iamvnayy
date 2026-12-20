@@ -1,7 +1,6 @@
 # Hi 👋 I'm Vinay Kumar
 
-🎓 BCA (AI & Data Science) Graduate  
-💻 Python Developer | Front-End Learner  
+🎓 BCA (AI & Data Science) Graduate    
 🚀 Aspiring Software Engineer
 
 ---
